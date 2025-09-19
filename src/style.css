@@ -1,0 +1,187 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+#root {
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.heading{
+    font-family:monospace;
+    color: rgb(56, 11, 20);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 5px;
+    background-color: #c0d7ff;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.password-display {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: border-color 0.3s ease;
+    overflow: hidden; 
+    text-overflow: ellipsis; /* Adds "..." for overflowing text */
+    white-space: nowrap; 
+    background-color: #f9f9f9; 
+    color: #333; 
+    cursor: pointer; 
+}
+
+
+.password-display:hover {
+    white-space: normal; 
+    overflow: visible; 
+    text-overflow: unset; 
+}
+
+.second {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px 5px;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 117, 140, 0.5);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #6a11cb;
+    outline: none;
+}
+
+/* Add styles for interactive checkboxes */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.checkbox-container input[type="checkbox"] {
+    display: none; 
+}
+
+.checkbox-container .custom-checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #6a11cb;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.checkbox-container input[type="checkbox"]:checked + .custom-checkbox {
+    background-color: #6a11cb;
+    border-color: #6a11cb;
+}
+
+.checkbox-container input[type="checkbox"]:checked + .custom-checkbox::after {
+    content: "✔";
+    color: #fff;
+    font-size: 14px;
+}
+
+.checkbox-container label {
+    margin-left: 10px;
+    font-size: 16px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.checkbox-container:hover label {
+    color: #6a11cb;
+}
+
+@media (max-width: 768px) {
+    #root {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .second {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    input {
+        font-size: 14px;
+    }
+}
+
+/* Add a fade-in animation for the container */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
